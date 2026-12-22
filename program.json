@@ -1,0 +1,1293 @@
+{
+ "version": "2.0.0-2026-12-21",
+ "start": "2026-10-05",
+ "profile": "upper",
+ "profiles": {
+  "upper": {
+   "name": "Haut du corps + Hyrox",
+   "pattern": {
+    "1": "A",
+    "2": "HYROX",
+    "3": "B",
+    "4": "HYROX",
+    "5": "RUN",
+    "6": "C",
+    "0": "REST"
+   },
+   "note": "A et B sont les deux séances maison prioritaires. C est facultative. Course le jour sans Hyrox ni séance maison."
+  },
+  "fger": {
+   "name": "FGE-R (portage)",
+   "pattern": {
+    "1": "A",
+    "2": "HYROX",
+    "3": "B",
+    "4": "HYROX",
+    "5": "RUCK",
+    "6": "REST",
+    "0": "RUCK"
+   },
+   "note": "Profil pour une année avec stage : la marche lestée remplace la course et la C. Charge 5 → 14 kg sur 16 semaines, +1–2 kg ou +1–2 km par semaine, jamais les deux."
+  },
+  "light": {
+   "name": "Semaine chargée (job, voyage)",
+   "pattern": {
+    "1": "HOTEL",
+    "2": "HYROX",
+    "3": "REST",
+    "4": "HYROX",
+    "5": "RUN",
+    "6": "REST",
+    "0": "REST"
+   },
+   "note": "Minimum : une séance haut du corps + Hyrox + une course."
+  }
+ },
+ "pattern": {
+  "1": "A",
+  "2": "HYROX",
+  "3": "B",
+  "4": "HYROX",
+  "5": "RUN",
+  "6": "C",
+  "0": "REST"
+ },
+ "templates": {
+  "A": {
+   "title": "Séance A — Tirage & prise",
+   "type": "strength",
+   "duration": "45 min",
+   "goal": "Tractions (excentrique + assistées), dos, bras, prise.",
+   "blocks": [
+    {
+     "title": "Échauffement (6 min)",
+     "items": [
+      {
+       "id": "pull_apart",
+       "ex": "Pull-apart élastique léger",
+       "sets": "2 × 15",
+       "rest": "—",
+       "note": "Omoplates serrées 1 s."
+      },
+      {
+       "id": "scap_pullup",
+       "ex": "Scapula pull-ups",
+       "sets": "2 × 8",
+       "rest": "30 s",
+       "note": "Coudes tendus."
+      },
+      {
+       "id": "hang",
+       "ex": "Suspension",
+       "sets": "2 × 15 s",
+       "rest": "30 s",
+       "note": "Épaules actives."
+      }
+     ]
+    },
+    {
+     "title": "Bloc 1 — Tractions",
+     "items": [
+      {
+       "id": "strict",
+       "ex": "Tractions strictes (tentatives)",
+       "sets": "{strict}",
+       "rest": "2 min",
+       "note": "Si 0 passe : noter 0, passer aux négatives. Ne pas forcer.",
+       "prog": "strict"
+      },
+      {
+       "id": "neg",
+       "ex": "Tractions négatives",
+       "sets": "{neg}",
+       "rest": "2 min",
+       "note": "Arrêter le bloc si la descente passe sous 3 s.",
+       "prog": "neg"
+      },
+      {
+       "id": "assist",
+       "ex": "Tractions assistées élastique 20 kg",
+       "sets": "{assist}",
+       "rest": "90 s",
+       "note": "Menton au-dessus, descente 2 s.",
+       "prog": "assist"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 2 — Dos",
+     "items": [
+      {
+       "id": "row",
+       "ex": "Rowing 1 bras (gilet par la sangle, sac, ou haltère)",
+       "sets": "{row}",
+       "rest": "75 s",
+       "note": "Coude vers la hanche, dos plat.",
+       "prog": "row"
+      },
+      {
+       "id": "row_band",
+       "ex": "Tirage élastique assis",
+       "sets": "{row_band}",
+       "rest": "60 s",
+       "note": "Buste droit.",
+       "prog": "row_band"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 3 — Épaules arrière & bras",
+     "items": [
+      {
+       "id": "facepull",
+       "ex": "Face pull élastique",
+       "sets": "{facepull}",
+       "rest": "45 s",
+       "note": "Coudes hauts.",
+       "prog": "facepull"
+      },
+      {
+       "id": "curl",
+       "ex": "Curl (élastique ou charge)",
+       "sets": "{curl}",
+       "rest": "60 s",
+       "note": "Descente 3 s.",
+       "prog": "curl"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 4 — Prise",
+     "items": [
+      {
+       "id": "hang",
+       "ex": "Suspension",
+       "sets": "{hang}",
+       "rest": "90 s",
+       "note": "Chrono.",
+       "prog": "hang"
+      },
+      {
+       "id": "farmer",
+       "ex": "Farmer's walk, 2 × 10 kg (gilet + sac)",
+       "sets": "{farmer}",
+       "rest": "60 s",
+       "note": "Épaules basses. +2 kg quand 3 × 90 s passent.",
+       "prog": "farmer"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Jamais à l'échec sur les tractions. Le ✓ compte les séries ; « ! » signale une série trop dure (la progression attend).",
+    "Sans barre : négatives → rowing lourd 5 × 5 ; suspension → tenue charge à bout de bras 2 × 30 s / main."
+   ]
+  },
+  "B": {
+   "title": "Séance B — Poussée, épaules, cou",
+   "type": "strength",
+   "duration": "45 min",
+   "goal": "Pompes, épaules, trapèzes, cou, gainage, + jambes légères.",
+   "blocks": [
+    {
+     "title": "Échauffement (5 min)",
+     "items": [
+      {
+       "id": "scap_pushup",
+       "ex": "Scap push-ups + cercles de bras",
+       "sets": "2 × 10",
+       "rest": "30 s",
+       "note": ""
+      },
+      {
+       "id": "pushup",
+       "ex": "Pompes sur les genoux",
+       "sets": "1 × 8",
+       "rest": "—",
+       "note": "Amplitude complète."
+      }
+     ]
+    },
+    {
+     "title": "Bloc 1 — Pompes",
+     "items": [
+      {
+       "id": "pushup",
+       "ex": "Pompes strictes menton au sol",
+       "sets": "{pushup}",
+       "rest": "90 s",
+       "note": "~60 % du max par série.",
+       "prog": "pushup"
+      },
+      {
+       "id": "pushup_w",
+       "ex": "Pompes lestées gilet",
+       "sets": "{pushup_w}",
+       "rest": "2 min",
+       "note": "Seulement si pompes ≥ 5 × 10. Sinon sauter.",
+       "prog": "pushup_w"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 2 — Épaules",
+     "items": [
+      {
+       "id": "pike",
+       "ex": "Pike push-ups (pieds sur chaise)",
+       "sets": "{pike}",
+       "rest": "90 s",
+       "note": "Ou développé haltères si dispo.",
+       "prog": "pike"
+      },
+      {
+       "id": "lateral",
+       "ex": "Élévations latérales",
+       "sets": "{lateral}",
+       "rest": "60 s",
+       "note": "Jusqu'à l'horizontale, descente 2 s.",
+       "prog": "lateral"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 3 — Trapèzes & cou",
+     "items": [
+      {
+       "id": "shrug",
+       "ex": "Shrugs (gilet à deux mains, sac ou haltères)",
+       "sets": "{shrug}",
+       "rest": "60 s",
+       "note": "Tenir 5 s en haut.",
+       "prog": "shrug"
+      },
+      {
+       "id": "neck",
+       "ex": "Cou isométrique 4 directions",
+       "sets": "{neck}",
+       "rest": "20 s",
+       "note": "Intensité 50 %.",
+       "prog": "neck"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 4 — Gainage & jambes",
+     "items": [
+      {
+       "id": "touch",
+       "ex": "Touchers d'épaules, gilet 10 kg",
+       "sets": "{touch}",
+       "rest": "60 s",
+       "note": "Bassin immobile.",
+       "prog": "touch"
+      },
+      {
+       "id": "plank",
+       "ex": "Planche avant-bras",
+       "sets": "{plank}",
+       "rest": "45 s",
+       "note": "",
+       "prog": "plank"
+      },
+      {
+       "id": "goblet",
+       "ex": "Goblet squat (gilet ou charge tenue devant)",
+       "sets": "{goblet}",
+       "rest": "60 s",
+       "note": "Facultatif les semaines à 3 Hyrox.",
+       "prog": "goblet"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Semaine à 3 Hyrox : sauter le bloc 4."
+   ]
+  },
+  "C": {
+   "title": "Séance C — Dos & gainage (courte)",
+   "type": "short",
+   "duration": "25 min",
+   "goal": "Volume dos léger et gainage, sans fatigue. Week-end ou 3e séance maison.",
+   "blocks": [
+    {
+     "title": "Séance",
+     "items": [
+      {
+       "id": "row",
+       "ex": "Rowing 1 bras léger (−2 kg)",
+       "sets": "3 × 12 / bras",
+       "rest": "60 s",
+       "note": "Technique."
+      },
+      {
+       "id": "ytw",
+       "ex": "Y-T-W allongée, 1 kg maxi",
+       "sets": "2 × 8 / lettre",
+       "rest": "45 s",
+       "note": "Tenir 1 s."
+      },
+      {
+       "id": "superman",
+       "ex": "Superman",
+       "sets": "2 × 12",
+       "rest": "45 s",
+       "note": "Tenir 2 s."
+      },
+      {
+       "id": "deadbug",
+       "ex": "Dead bug, 1 kg par main",
+       "sets": "3 × 10 / côté",
+       "rest": "45 s",
+       "note": ""
+      },
+      {
+       "id": "pushup",
+       "ex": "Pompes faciles",
+       "sets": "3 × 6",
+       "rest": "60 s",
+       "note": "Loin de l'échec."
+      },
+      {
+       "id": "hang",
+       "ex": "Suspension ou tenue charge",
+       "sets": "2 × 20 s",
+       "rest": "30 s",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "HYROX": {
+   "title": "Hyrox",
+   "type": "hyrox",
+   "duration": "60–90 min",
+   "goal": "Rien d'autre ce jour.",
+   "blocks": [
+    {
+     "title": "Autour de la séance",
+     "items": [
+      {
+       "id": "hyrox",
+       "ex": "Avant : ~50 g glucides 1–2 h avant · Après : whey 25–30 g + glucides",
+       "sets": "—",
+       "rest": "—",
+       "note": ""
+      },
+      {
+       "id": "ggt",
+       "ex": "Option matin : pompes faciles",
+       "sets": "2 × 6",
+       "rest": "2 min",
+       "note": "Sauter si fatigue."
+      }
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "RUN": {
+   "title": "Course à pied",
+   "type": "run",
+   "duration": "30–50 min",
+   "goal": "Entretien. Facile par défaut ; une semaine sur trois, 6–8 × 1 min vite / 1 min trot au milieu.",
+   "blocks": [
+    {
+     "title": "Séance",
+     "items": [
+      {
+       "id": "run_easy",
+       "ex": "Footing facile (aisance respiratoire)",
+       "sets": "{run_easy}",
+       "rest": "—",
+       "note": "5'30–6'/km. Noter les km.",
+       "prog": "run_easy"
+      },
+      {
+       "id": "stretch",
+       "ex": "Étirements mollets / ischios",
+       "sets": "5 min",
+       "rest": "—",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Jamais à fond la veille d'un Hyrox."
+   ]
+  },
+  "HOTEL": {
+   "title": "Hôtel — Haut du corps & bras",
+   "type": "strength",
+   "duration": "30 min",
+   "goal": "Salle d'hôtel : haltères, élastique, banc. Remplace A ou B en déplacement.",
+   "blocks": [
+    {
+     "title": "Échauffement (4 min)",
+     "items": [
+      {
+       "id": "pull_apart",
+       "ex": "Pull-apart élastique",
+       "sets": "2 × 15",
+       "rest": "—",
+       "note": ""
+      },
+      {
+       "id": "scap_pushup",
+       "ex": "Scap push-ups + cercles de bras",
+       "sets": "1 × 10 + 30 s",
+       "rest": "—",
+       "note": ""
+      },
+      {
+       "id": "pushup",
+       "ex": "Pompes",
+       "sets": "1 × 5",
+       "rest": "—",
+       "note": ""
+      }
+     ]
+    },
+    {
+     "title": "Bloc 1 — Tirage lourd",
+     "items": [
+      {
+       "id": "strict",
+       "ex": "Tractions strictes si barre",
+       "sets": "{strict}",
+       "rest": "90 s",
+       "note": "Sans barre : rowing lourd 5 × 5 à 16–20 kg.",
+       "prog": "strict"
+      },
+      {
+       "id": "row",
+       "ex": "Rowing 1 bras haltère",
+       "sets": "{row} (+2 kg vs maison)",
+       "rest": "60 s",
+       "note": "",
+       "prog": "row"
+      }
+     ]
+    },
+    {
+     "title": "Bloc 2 — Poussée (superset)",
+     "items": [
+      {
+       "id": "press",
+       "ex": "Développé haltères assis 8–10 kg",
+       "sets": "4 × 6",
+       "rest": "—",
+       "note": ""
+      },
+      {
+       "id": "pushup",
+       "ex": "Pompes pieds surélevés",
+       "sets": "4 × 8–10",
+       "rest": "75 s",
+       "note": "Repos après la paire."
+      }
+     ]
+    },
+    {
+     "title": "Bloc 3 — Bras (superset)",
+     "items": [
+      {
+       "id": "curl",
+       "ex": "Curl haltères 6–8 kg",
+       "sets": "3 × 10",
+       "rest": "—",
+       "note": ""
+      },
+      {
+       "id": "triceps",
+       "ex": "Extension triceps nuque, 1 haltère 8–10 kg",
+       "sets": "3 × 10",
+       "rest": "60 s",
+       "note": "Repos après la paire."
+      }
+     ]
+    },
+    {
+     "title": "Bloc 4 — Trapèzes, jambes",
+     "items": [
+      {
+       "id": "shrug",
+       "ex": "Shrugs haltères 2 × 14–16 kg",
+       "sets": "3 × 12",
+       "rest": "45 s",
+       "note": "Tenue 3 s."
+      },
+      {
+       "id": "goblet",
+       "ex": "Goblet squat",
+       "sets": "{goblet}",
+       "rest": "60 s",
+       "note": "",
+       "prog": "goblet"
+      },
+      {
+       "id": "farmer",
+       "ex": "Tenue haltères lourds le long du corps",
+       "sets": "2 × 30–45 s",
+       "rest": "45 s",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "RUCK": {
+   "title": "Marche lestée",
+   "type": "walk",
+   "duration": "30–90 min",
+   "goal": "Profil FGE-R. Charge ou distance, jamais les deux la même semaine.",
+   "blocks": [
+    {
+     "title": "Marche",
+     "items": [
+      {
+       "id": "walk",
+       "ex": "Marche avec sac (5 kg au départ)",
+       "sets": "{ruck}",
+       "rest": "—",
+       "note": "Sac haut et collé au dos. Noter km, charge, épaules, pieds. Charge ou durée, jamais les deux.",
+       "prog": "ruck"
+      },
+      {
+       "id": "stretch",
+       "ex": "Étirements + inspection des pieds",
+       "sets": "5 min",
+       "rest": "—",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "REST": {
+   "title": "Repos",
+   "type": "rest",
+   "duration": "",
+   "goal": "",
+   "blocks": [],
+   "notes": []
+  }
+ },
+ "state": {
+  "neg": {
+   "kind": "reps",
+   "sets": 4,
+   "reps": 3,
+   "minReps": 3,
+   "maxReps": 5,
+   "minSets": 3,
+   "maxSets": 5,
+   "label": "Tractions négatives",
+   "unit": "reps (descente 5 s)"
+  },
+  "assist": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 4,
+   "minReps": 4,
+   "maxReps": 8,
+   "minSets": 3,
+   "maxSets": 4,
+   "label": "Tractions assistées élastique 20 kg",
+   "unit": "reps"
+  },
+  "strict": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 1,
+   "minReps": 1,
+   "maxReps": 5,
+   "minSets": 3,
+   "maxSets": 6,
+   "label": "Tractions strictes",
+   "unit": "reps"
+  },
+  "row": {
+   "kind": "load",
+   "sets": 3,
+   "reps": 10,
+   "load": 10,
+   "minReps": 8,
+   "maxReps": 12,
+   "step": 2,
+   "label": "Rowing 1 bras",
+   "unit": "kg"
+  },
+  "row_band": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 12,
+   "minReps": 12,
+   "maxReps": 15,
+   "minSets": 3,
+   "maxSets": 4,
+   "label": "Tirage élastique assis",
+   "unit": "reps"
+  },
+  "facepull": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 15,
+   "minReps": 12,
+   "maxReps": 20,
+   "minSets": 2,
+   "maxSets": 3,
+   "label": "Face pull",
+   "unit": "reps"
+  },
+  "curl": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 12,
+   "minReps": 10,
+   "maxReps": 15,
+   "minSets": 2,
+   "maxSets": 3,
+   "label": "Curl",
+   "unit": "reps"
+  },
+  "hang": {
+   "kind": "time",
+   "sets": 3,
+   "secs": 20,
+   "minSecs": 15,
+   "maxSecs": 60,
+   "stepSecs": 5,
+   "minSets": 2,
+   "maxSets": 3,
+   "label": "Suspension",
+   "unit": "s"
+  },
+  "farmer": {
+   "kind": "time",
+   "sets": 3,
+   "secs": 40,
+   "minSecs": 30,
+   "maxSecs": 90,
+   "stepSecs": 10,
+   "minSets": 2,
+   "maxSets": 3,
+   "label": "Farmer's walk (2 × 10 kg, +2 kg quand 3 × 90 s passent)",
+   "unit": "s"
+  },
+  "pushup": {
+   "kind": "reps",
+   "sets": 5,
+   "reps": 6,
+   "minReps": 6,
+   "maxReps": 12,
+   "minSets": 4,
+   "maxSets": 6,
+   "label": "Pompes",
+   "unit": "reps"
+  },
+  "pushup_w": {
+   "kind": "load",
+   "sets": 3,
+   "reps": 5,
+   "load": 6,
+   "minReps": 5,
+   "maxReps": 8,
+   "step": 2,
+   "maxLoad": 10,
+   "label": "Pompes lestées",
+   "unit": "kg (gilet)"
+  },
+  "pike": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 6,
+   "minReps": 6,
+   "maxReps": 10,
+   "minSets": 3,
+   "maxSets": 4,
+   "label": "Pike push-ups",
+   "unit": "reps"
+  },
+  "lateral": {
+   "kind": "load",
+   "sets": 3,
+   "reps": 12,
+   "load": 3,
+   "minReps": 10,
+   "maxReps": 15,
+   "step": 1,
+   "label": "Élévations latérales",
+   "unit": "kg / main"
+  },
+  "shrug": {
+   "kind": "load",
+   "sets": 3,
+   "reps": 12,
+   "load": 6,
+   "minReps": 10,
+   "maxReps": 15,
+   "step": 2,
+   "label": "Shrugs",
+   "unit": "kg"
+  },
+  "neck": {
+   "kind": "time",
+   "sets": 2,
+   "secs": 20,
+   "minSecs": 20,
+   "maxSecs": 45,
+   "stepSecs": 5,
+   "minSets": 2,
+   "maxSets": 2,
+   "label": "Cou isométrique",
+   "unit": "s / direction"
+  },
+  "touch": {
+   "kind": "reps",
+   "sets": 3,
+   "reps": 16,
+   "minReps": 16,
+   "maxReps": 24,
+   "minSets": 3,
+   "maxSets": 3,
+   "label": "Touchers d'épaules gilet 10 kg",
+   "unit": "reps"
+  },
+  "plank": {
+   "kind": "time",
+   "sets": 3,
+   "secs": 40,
+   "minSecs": 30,
+   "maxSecs": 120,
+   "stepSecs": 10,
+   "minSets": 2,
+   "maxSets": 3,
+   "label": "Planche",
+   "unit": "s"
+  },
+  "goblet": {
+   "kind": "load",
+   "sets": 3,
+   "reps": 12,
+   "load": 14,
+   "minReps": 10,
+   "maxReps": 15,
+   "step": 2,
+   "label": "Goblet squat",
+   "unit": "kg"
+  },
+  "run_easy": {
+   "kind": "time",
+   "sets": 1,
+   "secs": 1800,
+   "minSecs": 1500,
+   "maxSecs": 3000,
+   "stepSecs": 300,
+   "minSets": 1,
+   "maxSets": 1,
+   "label": "Footing facile",
+   "unit": "min"
+  },
+  "ruck": {
+   "kind": "time",
+   "sets": 1,
+   "secs": 1800,
+   "minSecs": 1800,
+   "maxSecs": 5400,
+   "stepSecs": 300,
+   "minSets": 1,
+   "maxSets": 1,
+   "label": "Marche lestée (charge : sac 5 kg au départ, +1–2 kg toutes les 4 semaines, plafond 14 kg)",
+   "unit": "min"
+  }
+ },
+ "rules": [
+  {
+   "key": "reps",
+   "text": "Exercice en séries × reps : si toutes les séries sont faites (compteur au max) sans « ! », la semaine suivante propose +1 rep. Au max de reps : +1 série et retour au minimum de reps, jusqu'au max de séries."
+  },
+  {
+   "key": "load",
+   "text": "Exercice avec charge : si toutes les séries sont faites au max de reps deux séances de suite sans « ! », la charge monte d'un cran et les reps reviennent au minimum. Sinon +1 rep comme ci-dessus."
+  },
+  {
+   "key": "time",
+   "text": "Exercice chronométré : si toutes les séries sont tenues sans « ! », +5 s (planche +10 s, footing +5 min)."
+  },
+  {
+   "key": "hold",
+   "text": "Un « ! » sur l'exercice = la prescription ne bouge pas. Deux « ! » de suite = une série en moins (ou un cran de charge en moins)."
+  },
+  {
+   "key": "skip",
+   "text": "Séance sautée ou exercice non fait = rien ne bouge. On ne rattrape pas."
+  },
+  {
+   "key": "deload",
+   "text": "Après 4 semaines consécutives avec ≥ 4 séances faites, l'app propose une semaine légère : −1 série partout (minimum 2), charges gardées. Puis reprise au niveau d'avant."
+  },
+  {
+   "key": "pullups",
+   "text": "Tractions : quand 3 × 3 strictes passent, les négatives disparaissent de la séance A (le ✓ reste possible). Quand 3 × 5 passent : objectif atteint, on passe à des strictes lestées (gilet 6 kg, 3 × 2)."
+  },
+  {
+   "key": "pushups",
+   "text": "Pompes lestées : seulement quand les pompes strictes atteignent 5 × 10. Plafond gilet 10 kg."
+  },
+  {
+   "key": "hyrox3",
+   "text": "Semaine à 3 Hyrox : B sans le bloc 4, C sautée, course remplacée par repos."
+  },
+  {
+   "key": "test",
+   "text": "Test toutes les 4 semaines (onglet Tests) : tractions max, pompes max, suspension, planche, poids. Les cibles sont dans Objectifs."
+  }
+ ],
+ "goals": [
+  {
+   "test": "Tractions strictes (reps)",
+   "target": 6,
+   "label": "Tractions"
+  },
+  {
+   "test": "Pompes strictes (reps)",
+   "target": 25,
+   "label": "Pompes"
+  },
+  {
+   "test": "Suspension (s)",
+   "target": 60,
+   "label": "Suspension"
+  },
+  {
+   "test": "Planche (s)",
+   "target": 120,
+   "label": "Planche"
+  },
+  {
+   "test": "Poids (kg)",
+   "target": 55,
+   "label": "Poids"
+  }
+ ],
+ "tests": [
+  "Tractions strictes (reps)",
+  "Pompes strictes (reps)",
+  "Suspension (s)",
+  "Planche (s)",
+  "Tenue arme 3,6 kg (s)",
+  "Poids (kg)",
+  "Tour de bras contracté (cm)"
+ ],
+ "glossary": {
+  "pull_apart": {
+   "name": "Pull-apart élastique",
+   "how": "Élastique tenu devant soi, bras tendus, largeur épaules. Écarter les mains jusqu'à ce que l'élastique touche la poitrine, en serrant les omoplates ; revenir lentement.",
+   "cues": [
+    "Bras tendus tout du long",
+    "Épaules basses, pas de haussement",
+    "1 s de contraction en fin de mouvement"
+   ],
+   "why": "Erreur fréquente : plier les coudes et tirer avec les biceps. Rôle : échauffement des épaules, renfort des muscles qui stabilisent l'omoplate sous les sangles."
+  },
+  "dislocation": {
+   "name": "Dislocations d'épaules",
+   "how": "Élastique tenu en prise large, bras tendus. Passer l'élastique de devant les cuisses jusque derrière le dos par-dessus la tête, puis revenir. Si ça coince, prendre plus large.",
+   "cues": [
+    "Lent, sans à-coups",
+    "Coudes verrouillés",
+    "Élargir la prise plutôt que forcer"
+   ],
+   "why": "Rôle : mobilité de l'épaule, utile avant tractions et développé."
+  },
+  "scap_pullup": {
+   "name": "Scapula pull-ups",
+   "how": "Suspendue à la barre, bras tendus. Sans plier les coudes, abaisser les épaules (le corps monte de quelques cm, le cou s'allonge), tenir 1 s, relâcher.",
+   "cues": [
+    "Coudes tendus en permanence",
+    "Mouvement de 5–8 cm, pas plus",
+    "Imaginer serrer une balle sous les aisselles"
+   ],
+   "why": "C'est le premier mouvement d'une traction. Erreur : plier les coudes."
+  },
+  "hang": {
+   "name": "Suspension à la barre",
+   "how": "Suspendue, prise pronation largeur épaules, épaules actives (légèrement abaissées), corps gainé, respiration calme.",
+   "cues": [
+    "Prise entière, pouce autour de la barre",
+    "Ne pas se laisser complètement « pendre » dans les épaules",
+    "Chrono"
+   ],
+   "why": "Rôle : prise, avant-bras, tolérance des épaules. Cible : 60 s en S16."
+  },
+  "neg": {
+   "name": "Tractions négatives",
+   "how": "Monter menton au-dessus de la barre avec une chaise ou un petit saut. Descendre le plus lentement possible (5–6 s) jusqu'aux bras tendus. Redescendre de la chaise, repos, recommencer.",
+   "cues": [
+    "Descente régulière, pas de blocage puis chute",
+    "Coudes vers le sol, pas vers l'extérieur",
+    "Terminer bras complètement tendus"
+   ],
+   "why": "Pourquoi : la phase excentrique se travaille avec plus de charge que la concentrique ; c'est la voie standard de 0 vers 1–3 tractions. Arrêter la série dès que la descente passe sous 3 s."
+  },
+  "assist": {
+   "name": "Tractions assistées élastique",
+   "how": "Élastique accroché à la barre, un pied (ou un genou) dedans. Tirer jusqu'au menton au-dessus de la barre, descendre contrôlé 2 s.",
+   "cues": [
+    "Même trajectoire qu'une traction stricte",
+    "Pas d'élan des jambes",
+    "Élastique 15 kg = plus facile que 10 kg"
+   ],
+   "why": "Rôle : volume sur toute l'amplitude. On passe de 15 kg à 10 kg, puis à des strictes."
+  },
+  "strict": {
+   "name": "Tractions strictes",
+   "how": "Suspension bras tendus, prise pronation, monter jusqu'au menton au-dessus de la barre sans élan, descendre contrôlé.",
+   "cues": [
+    "Commencer par abaisser les épaules (scapula pull-up)",
+    "Poitrine vers la barre",
+    "Bras tendus en bas de chaque rep"
+   ],
+   "why": "Clusters : séries de 2 avec 2 min 30 de repos pour accumuler des reps de qualité sans échec."
+  },
+  "row": {
+   "name": "Rowing 1 bras",
+   "how": "Main libre et genou (ou main) appuyés sur une chaise, dos plat parallèle au sol. Tirer l'haltère (ou le sac par la poignée) vers la hanche, coude le long du corps, tenir 1 s, redescendre bras tendu.",
+   "cues": [
+    "Dos plat, regard au sol",
+    "Pas de rotation du buste",
+    "Tirer vers la hanche, pas vers l'épaule"
+   ],
+   "why": "Principal exercice de dos du plan : grand dorsal, rhomboïdes, trapèzes moyens. C'est ce qui tient le sac."
+  },
+  "row_band": {
+   "name": "Tirage élastique assis",
+   "how": "Assise au sol jambes tendues, élastique passé autour des pieds (ou fixé devant). Tirer les mains vers le ventre, coudes serrés, serrer les omoplates, revenir lentement.",
+   "cues": [
+    "Buste droit, ne pas se pencher en arrière",
+    "Contraction 1 s omoplates serrées",
+    "Retour contrôlé"
+   ],
+   "why": "Variante légère du rowing, pour le volume."
+  },
+  "facepull": {
+   "name": "Face pull élastique",
+   "how": "Élastique fixé à hauteur de visage (ou de poitrine). Tirer vers le visage en écartant les mains, coudes hauts, finir mains près des oreilles.",
+   "cues": [
+    "Coudes au-dessus des poignets",
+    "Omoplates serrées en fin de mouvement",
+    "Léger : c'est un exercice de précision"
+   ],
+   "why": "Rôle : arrière d'épaule et coiffe des rotateurs ; prévention des douleurs d'épaule sous les sangles."
+  },
+  "curl": {
+   "name": "Curl biceps",
+   "how": "Élastique sous les pieds ou haltères. Fléchir les coudes, coudes collés au corps, descente lente (3 s).",
+   "cues": [
+    "Pas d'élan du dos",
+    "Amplitude complète",
+    "Descente plus lente que la montée"
+   ],
+   "why": "Biceps = aide directe aux tractions."
+  },
+  "farmer": {
+   "name": "Farmer's walk",
+   "how": "Marcher avec une charge lourde dans chaque main, bras le long du corps, épaules basses, buste droit, pas courts et rapides.",
+   "cues": [
+    "Épaules basses et en arrière",
+    "Regarder loin devant",
+    "Ne pas laisser les épaules s'affaisser en fin de série"
+   ],
+   "why": "Rôle : prise, trapèzes, gainage. Transfert direct au port d'objets lourds et de l'arme."
+  },
+  "pushup": {
+   "name": "Pompes strictes",
+   "how": "Planche haute, mains sous les épaules ou légèrement plus larges, corps en ligne. Descendre jusqu'au menton (ou poitrine) au sol, coudes à ~45° du corps, remonter bras tendus.",
+   "cues": [
+    "Fessiers et abdos serrés : pas de cambrure",
+    "Coudes ni collés ni à 90°",
+    "Amplitude complète à chaque rep"
+   ],
+   "why": "Les séances sont à ~60 % du max par série, jamais à l'échec : le volume construit, le test mesure."
+  },
+  "pushup_w": {
+   "name": "Pompes lestées",
+   "how": "Pompes strictes avec le gilet lesté. Même technique, charge sur le haut du dos.",
+   "cues": [
+    "Gilet serré pour qu'il ne glisse pas",
+    "Amplitude complète",
+    "Garder 1–2 reps de réserve"
+   ],
+   "why": "Progression de 6 à 10 kg. Plafond volontaire 10 kg (≈ 20 % du poids de corps)."
+  },
+  "scap_pushup": {
+   "name": "Scap push-ups",
+   "how": "Planche haute, bras tendus. Sans plier les coudes, laisser les omoplates se rapprocher (le buste descend de quelques cm), puis les écarter en poussant le sol.",
+   "cues": [
+    "Coudes verrouillés",
+    "Petit mouvement",
+    "Bassin immobile"
+   ],
+   "why": "Échauffement des muscles qui fixent l'omoplate (dentelé antérieur)."
+  },
+  "pike": {
+   "name": "Pike push-ups",
+   "how": "Pieds sur une chaise, hanches hautes, corps en V inversé. Descendre la tête vers le sol en pliant les coudes, remonter.",
+   "cues": [
+    "Coudes à ~45°, pas écartés",
+    "Regarder entre les pieds",
+    "Plus les hanches sont hautes, plus c'est dur"
+   ],
+   "why": "Remplace le développé militaire sans matériel : épaules avant et triceps."
+  },
+  "press": {
+   "name": "Développé haltères",
+   "how": "Assise ou debout, haltères à hauteur d'épaules, paumes vers l'avant. Pousser au-dessus de la tête jusqu'aux bras tendus, redescendre contrôlé.",
+   "cues": [
+    "Abdos serrés, pas de cambrure",
+    "Trajectoire verticale, pas vers l'avant",
+    "Bras tendus en haut sans verrouiller brutalement"
+   ],
+   "why": "Épaules, triceps, haut des trapèzes. Charges : 2 × 4–5 kg au départ."
+  },
+  "lateral": {
+   "name": "Élévations latérales",
+   "how": "Petits poids ou élastique sous les pieds. Lever les bras sur les côtés jusqu'à l'horizontale, coudes légèrement fléchis, descendre en 2 s.",
+   "cues": [
+    "Pas d'élan",
+    "S'arrêter à l'horizontale",
+    "Léger : 2–3 kg suffisent"
+   ],
+   "why": "Deltoïde moyen : largeur et volume d'épaules."
+  },
+  "shrug": {
+   "name": "Shrugs",
+   "how": "Haltères le long du corps ou sac tenu devant à deux mains. Hausser les épaules droit vers les oreilles, tenir 5 s en haut, redescendre lentement.",
+   "cues": [
+    "Pas de rotation des épaules",
+    "Bras tendus, c'est un mouvement d'épaules",
+    "Tenue isométrique en haut"
+   ],
+   "why": "Trapèzes supérieurs : c'est précisément ce qui encaisse les sangles du sac."
+  },
+  "neck": {
+   "name": "Cou isométrique",
+   "how": "Main posée sur le front : pousser la tête contre la main sans bouger, 20–45 s. Idem main sur la nuque, puis tempe gauche, tempe droite.",
+   "cues": [
+    "Intensité modérée (50 %)",
+    "Respirer normalement",
+    "Augmenter la durée avant l'intensité"
+   ],
+   "why": "Rôle : port du casque et des sangles, résistance aux chocs. Jamais de mouvement brusque avec charge."
+  },
+  "touch": {
+   "name": "Touchers d'épaules",
+   "how": "Planche haute, pieds écartés largeur hanches, gilet lesté. Toucher l'épaule gauche avec la main droite, reposer, puis l'inverse, sans que le bassin bouge.",
+   "cues": [
+    "Bassin immobile : c'est le but",
+    "Rythme régulier",
+    "Pieds plus écartés = plus facile"
+   ],
+   "why": "Gainage anti-rotation + stabilité d'épaule sur un bras."
+  },
+  "plank": {
+   "name": "Planche",
+   "how": "Avant-bras au sol, coudes sous les épaules, corps en ligne de la tête aux talons. Tenir.",
+   "cues": [
+    "Fessiers serrés",
+    "Pas de cambrure, pas de fesses en l'air",
+    "Arrêter quand le bassin descend"
+   ],
+   "why": "Référence de gainage ; avec gilet à partir du bloc 3."
+  },
+  "ytw": {
+   "name": "Y-T-W",
+   "how": "Allongée sur le ventre, front au sol. Lever les bras tendus en Y (vers l'avant en diagonale), tenir 1 s ; puis en T (sur les côtés) ; puis en W (coudes pliés). 1 kg maximum dans les mains.",
+   "cues": [
+    "Pouces vers le ciel",
+    "Décoller les bras, pas la poitrine",
+    "Léger : c'est du contrôle"
+   ],
+   "why": "Muscles profonds de l'épaule et du haut du dos ; prévention des douleurs sous sangles."
+  },
+  "superman": {
+   "name": "Superman",
+   "how": "Allongée sur le ventre, bras devant. Décoller simultanément bras et jambes, tenir 2 s, reposer.",
+   "cues": [
+    "Regard au sol, nuque longue",
+    "Mouvement de quelques cm",
+    "Pas de blocage de respiration"
+   ],
+   "why": "Lombaires et fessiers : protègent le bas du dos sous charge."
+  },
+  "deadbug": {
+   "name": "Dead bug",
+   "how": "Allongée sur le dos, bras vers le plafond, hanches et genoux à 90°. Allonger lentement une jambe et le bras opposé, bas du dos plaqué au sol, revenir.",
+   "cues": [
+    "Lombaires collées au sol tout le temps",
+    "Lent",
+    "Expirer en allongeant"
+   ],
+   "why": "Gainage profond, coordination."
+  },
+  "walk": {
+   "name": "Marche avec sac",
+   "how": "Sac réglé : charge dense, haute et contre le dos ; sangles serrées ; ceinture ventrale serrée si le sac en a une. Marcher à allure soutenue mais tenable (5,5–6 km/h sur plat).",
+   "cues": [
+    "Pas courts en montée",
+    "Au premier point chaud au pied : s'arrêter et taper",
+    "Fourmillements dans les bras = desserrer immédiatement"
+   ],
+   "why": "C'est l'entraînement le plus spécifique du plan. Charge et distance n'augmentent jamais la même semaine. Rangers à partir de S6."
+  },
+  "arm_hold": {
+   "name": "Tenue « arme » bras tendus",
+   "how": "Objet de 3,6 kg tenu à deux mains, bras tendus devant à hauteur d'épaules. Tenir le plus longtemps possible sans que les mains passent sous la ligne des épaules.",
+   "cues": [
+    "Épaules basses",
+    "Abdos serrés, pas de cambrure",
+    "Chrono"
+   ],
+   "why": "Cible : 60–90 s. Mesure la fatigue d'épaule spécifique au port de l'arme."
+  },
+  "stretch": {
+   "name": "Étirements",
+   "how": "Pectoraux : avant-bras contre un cadre de porte, avancer le buste. Dorsaux : suspension passive à la barre. Mollets : talon au sol, jambe arrière tendue, puis genou fléchi. Ischios : jambe tendue sur une marche.",
+   "cues": [
+    "30 s par position",
+    "Respiration lente",
+    "Pas de douleur vive"
+   ],
+   "why": "Retour au calme ; pas d'effet prouvé sur les courbatures, utile pour la mobilité."
+  },
+  "calf": {
+   "name": "Mollets et tibial antérieur",
+   "how": "Montées sur pointes : sur une marche, monter sur la pointe des pieds, descendre talon sous le niveau de la marche. Relevés de pointes : dos au mur, talons au sol, relever les orteils vers soi.",
+   "cues": [
+    "Lent en descente",
+    "Amplitude complète",
+    "2× par semaine dès S5"
+   ],
+   "why": "Prévention de la périostite tibiale, fréquente au début du port de charge en rangers."
+  },
+  "hyrox": {
+   "name": "Hyrox",
+   "how": "Séance en salle, inchangée. Rien d'autre ce jour-là.",
+   "cues": [
+    "Repas 1–2 h avant : ~50 g de glucides",
+    "Whey 25–30 g + glucides dans les 2 h après"
+   ],
+   "why": "Reste à 2× par semaine pendant tout le plan."
+  },
+  "ggt": {
+   "name": "Pompes du matin (facultatif)",
+   "how": "2 séries de 6 pompes faciles, loin de l'échec, 2 min de repos. Sauter si fatigue ou si l'Hyrox est le matin.",
+   "cues": [
+    "Jamais à l'échec",
+    "Technique parfaite"
+   ],
+   "why": "Pratique de fréquence : plus de répétitions de qualité dans la semaine sans fatigue."
+  },
+  "test_pull": {
+   "name": "Test tractions",
+   "how": "Après échauffement : une seule série maximale de tractions strictes (pronation, menton au-dessus, bras tendus en bas).",
+   "cues": [
+    "Repos 4 min avant le test suivant"
+   ],
+   "why": "Même protocole à chaque test (S4, S8, S12, S16, S20, S24)."
+  },
+  "test_push": {
+   "name": "Test pompes",
+   "how": "Une série maximale de pompes strictes menton au sol, sans pause de plus de 2 s.",
+   "cues": [],
+   "why": "Référence de départ : 11."
+  },
+  "test_walk": {
+   "name": "Test marche",
+   "how": "Même parcours plat à chaque test, allure soutenue mais tenable. Noter le temps, le ressenti épaules/nuque/pieds juste après, et les courbatures le lendemain matin.",
+   "cues": [
+    "Ne pas courir",
+    "Rangers dès le test S8"
+   ],
+   "why": "Sert à calibrer le bloc suivant."
+  },
+  "weigh": {
+   "name": "Pesée",
+   "how": "Le matin, après les toilettes, avant de manger, 2–3 fois par semaine. Noter la moyenne de la semaine, pas une pesée isolée.",
+   "cues": [],
+   "why": "Cible : +0,10–0,15 kg par semaine en moyenne."
+  },
+  "triceps": {
+   "name": "Extension triceps nuque",
+   "how": "Un haltère tenu à deux mains par une extrémité, bras tendus au-dessus de la tête. Plier les coudes pour descendre l'haltère derrière la nuque, remonter en tendant les bras.",
+   "cues": [
+    "Coudes serrés, pointés vers le plafond",
+    "Seuls les avant-bras bougent",
+    "Abdos serrés, pas de cambrure",
+    "Descente 2 s"
+   ],
+   "why": "Triceps : finit les pompes et le développé. Si l'épaule tire : pompes prise serrée 3 × 8 à la place."
+  },
+  "goblet": {
+   "name": "Goblet squat",
+   "how": "Charge tenue contre la poitrine à deux mains (gilet plié, sac, haltère vertical). Pieds largeur épaules, descendre en squat complet coudes entre les genoux, remonter.",
+   "cues": [
+    "Talons au sol",
+    "Buste droit, la charge aide à l'équilibre",
+    "Descente 2 s"
+   ],
+   "why": "Jambes et gainage sans matériel lourd ; complément léger de l'Hyrox, à sauter les semaines à 3 Hyrox."
+  },
+  "run_easy": {
+   "name": "Footing facile",
+   "how": "Course en aisance respiratoire : tu peux parler en phrases. 5'30–6'/km pour toi. Une semaine sur trois : au milieu, 6–8 × 1 min vite / 1 min trot.",
+   "cues": [
+    "Si tu ne peux pas parler, ralentir",
+    "Jamais à fond la veille d'un Hyrox"
+   ],
+   "why": "Entretien cardio à faible coût de récupération ; l'intensité vient déjà de l'Hyrox."
+  }
+ },
+ "nutrition": [
+  "Petit-déjeuner, tous les jours : tartines + 1 œuf + 20 g de whey isolate dans du lait froid (≈ 30 g de protéines). Pas dans le café chaud : ça floconne.",
+  "Déjeuner et dîner : une portion de protéines de la taille de la paume (viande, poisson, œufs, tofu, légumineuses) ≈ 25–30 g.",
+  "Un yaourt, skyr ou fromage blanc dans la journée. Total visé ≈ 100 g/j sans compter.",
+  "Shake post-séance : seulement si le prochain repas est à plus de 2 h.",
+  "Caséine le soir : seulement si le dîner a été léger en protéines (pâtes, soupe, pizza). Pas en routine.",
+  "Créatine : 3 g chaque jour, repos compris, avec un repas. Attendre +0,5–1 kg d'eau les premières semaines.",
+  "Hyrox : ~50 g de glucides 1–2 h avant (pain, riz, banane) ; 1 café 30–60 min avant, pas plus.",
+  "Séances < 90 min : de l'eau suffit.",
+  "Marche > 90 min ou 2 jours consécutifs : 400–600 ml/h + une pastille d'électrolytes ou un en-cas salé ; 30–40 g de glucides/h au-delà de 90 min.",
+  "Balance : 2–3 pesées par semaine le matin, juger la moyenne sur 3 semaines. Cible +0,10 à 0,15 kg/sem ; sinon ±100 kcal.",
+  "Trop de protéines (shake en plus) : sans danger à ce niveau ; le seul risque est de couper l'appétit au repas suivant."
+ ],
+ "history": [
+  {
+   "from": "2026-10-05",
+   "to": "2026-10-25",
+   "text": "Semaines 1–3 du plan FGE-R : 4 séances/sem, tractions négatives 4×3–4×4, assistées élastique 20 kg 4×4 (2 passent menton au-dessus), rowing 10 kg, pompes 5×7, touchers gilet 10 kg, élévations 2×3 kg. Zéro marche lestée."
+  },
+  {
+   "from": "2026-10-26",
+   "to": "2026-12-15",
+   "text": "Hyrox maintenu (jusqu'à 1 h 30), séances maison abandonnées. Aucun test, aucune pesée."
+  },
+  {
+   "from": "2026-12-16",
+   "to": "2026-12-16",
+   "text": "Séance hôtel haltères : rowing lourd, développé, triceps, + goblet squat 3×12 à 14 kg."
+  },
+  {
+   "from": "2026-12-21",
+   "to": null,
+   "text": "v2 : programme haut du corps + Hyrox, reprise des tractions au niveau de la semaine 1. Nouveau travail le 15 janvier 2027 : motif hebdo à ajuster."
+  }
+ ]
+}
